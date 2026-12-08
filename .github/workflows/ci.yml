@@ -22,6 +22,7 @@ jobs:
       - name: Docker build and push 
         uses: docker/build-push-action@v7
         with:
+          context: .
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/app:latest
 
