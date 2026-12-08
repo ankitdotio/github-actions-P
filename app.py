@@ -1,3 +1,4 @@
+#this is an addition to just check to the ci pipeline
 from PIL import Image
 
 ASCII_CHARS = ["@", "#", "S", "%", "?", "*", "+", ";", ":", ",", "."]
