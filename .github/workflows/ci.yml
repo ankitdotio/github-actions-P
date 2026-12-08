@@ -23,7 +23,7 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           push: true
-          tags: ${{ secrets.DOCKERHUB_TOKEN }}/app:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/app:latest
 
       - name: Verify Docker
         run: docker --version
