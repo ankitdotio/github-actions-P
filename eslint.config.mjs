@@ -13,7 +13,7 @@ export default [
   js.configs.recommended,
 
   {
-    files: ["**/*.js", "**/*.cjs", "**/*.mjs"],
+    files: ["**/*.js", "**/*.cjs"],
 
     languageOptions: {
       ecmaVersion: "latest",
